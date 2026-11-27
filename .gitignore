@@ -1,0 +1,23 @@
+# 依赖与构建产物
+node_modules/
+dist/
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# 本地用户数据与历史资料（禁止提交到开源仓库）
+历史文件/
+data/
+*.pdf
+*.docx
+
+# 日志与系统临时文件
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
